@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Título SEO -->
+  <title>Financial Capital - Consultoria Financeira e Gestão de Capital</title>
+
+  <!-- Meta descrição: clara e com palavras-chave -->
+  <meta name="description" content="A Financial Capital oferece soluções em consultoria financeira, gestão de capital e contabilidade para impulsionar o crescimento do seu negócio.">
+
+  <!-- Palavras-chave (opcional) -->
+  <meta name="keywords" content="consultoria financeira, gestão de capital, contabilidade, planejamento financeiro, Financial Capital">
+
+  <!-- Autor -->
+  <meta name="author" content="Financial Capital">
+
+  <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+  <meta property="og:title" content="Financial Capital - Consultoria Financeira e Gestão de Capital">
+  <meta property="og:description" content="Serviços especializados em consultoria financeira, contabilidade e gestão de capital para empresas de todos os portes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:url" content="https://www.seudominio.com.br">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Financial Capital - Consultoria Financeira">
+  <meta name="twitter:description" content="Impulsione o crescimento do seu negócio com consultoria financeira e gestão de capital.">
+  <meta name="twitter:image" content="logo.png">
+
+  <!-- URL Canônica -->
+  <link rel="canonical" href="https://www.seudominio.com.br" />
+
+  <!-- Google Fonts: Inter + Playfair Display -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <style>
+   /* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(0, 50, 100, 0.7)), url('Demo.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+}
+
+/* Título principal */
+h1 {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Subtítulos */
+h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: #00aaff;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h3 {
+  font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+  color: #00aaff;
+  margin-bottom: 1rem;
+}
+
+/* Parágrafos */
+p {
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+  font-weight: 400;
+  color: #f5f5f5;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Botão voltar */
+.btn-voltar {
+  position: fixed;
+  top: 25px;
+  left: 25px;
+  z-index: 1000;
+}
+.btn-voltar button,
+.btn-voltar .voltar-btn {
+  background: linear-gradient(135deg, #00aaff 0%, #0077cc 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 16px rgba(0, 170, 255, 0.3);
+}
+.btn-voltar button:hover,
+.btn-voltar .voltar-btn:hover {
+  background: linear-gradient(135deg, #0077cc 0%, #005599 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 24px rgba(0, 170, 255, 0.4);
+}
+
+/* Seções principais */
+.section {
+  padding: 80px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Critérios */
+.criteria-section {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 60px 40px;
+  margin: 40px 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.criteria-container {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 60px;
+  align-items: center;
+  width: 100%;
+}
+
+.criteria-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.criteria-list {
+  list-style: none;
+  margin: 30px 0;
+}
+.criteria-list li {
+  background: rgba(0, 170, 255, 0.1);
+  border-left: 4px solid #00aaff;
+  padding: 20px 25px;
+  margin: 15px 0;
+  border-radius: 0 12px 12px 0;
+  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  color: #e8f4ff;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.criteria-list li::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, rgba(0, 170, 255, 0.05) 0%, transparent 100%);
+  transition: opacity 0.3s ease;
+  opacity: 0;
+}
+.criteria-list li:hover::before {
+  opacity: 1;
+}
+.criteria-list li:hover {
+  transform: translateX(10px);
+  background: rgba(0, 170, 255, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 170, 255, 0.2);
+}
+.criteria-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.criteria-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  filter: brightness(1.1) saturate(1.1);
+}
+.criteria-image img:hover {
+  transform: scale(1.05) rotateY(5deg);
+  box-shadow: 0 20px 60px rgba(0, 170, 255, 0.2);
+}
+
+/* Formulário */
+.form-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+.form-box {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(25px);
+  border-radius: 24px;
+  padding: 50px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  animation: fadeSlideInForm 1.2s ease forwards;
+}
+@keyframes fadeSlideInForm {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.form-box h1 {
+  text-align: center;
+  margin-bottom: 35px;
+  background: linear-gradient(135deg, #00aaff 0%, #0099ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.form-box label {
+  margin-top: 25px;
+  font-weight: 600;
+  display: block;
+  color: #e8f4ff;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+.input-group i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00aaff;
+  z-index: 2;
+  font-size: 1.1rem;
+}
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 15px 15px 15px 45px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.form-box input:focus,
+.form-box textarea:focus {
+  outline: none;
+  border-color: #00aaff;
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 0 0 3px rgba(0, 170, 255, 0.1), inset 0 2px 8px rgba(0, 0, 0, 0.05);
+  transform: translateY(-1px);
+}
+.form-box textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
+}
+.form-box input[type="submit"] {
+  background: linear-gradient(135deg, #00aaff 0%, #0077cc 100%);
+  color: white;
+  margin-top: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 6px 24px rgba(0, 170, 255, 0.3);
+}
+.form-box input[type="submit"]:hover {
+  background: linear-gradient(135deg, #0077cc 0%, #005599 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 36px rgba(0, 170, 255, 0.4);
+}
+
+/* Checkbox */
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 30px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.checkbox-group input[type="checkbox"] {
+  margin: 0;
+  width: auto;
+  min-width: 18px;
+  height: 18px;
+  accent-color: #00aaff;
+}
+.checkbox-group label {
+  margin: 0;
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: #d0e8ff;
+  line-height: 1.5;
+}
+.checkbox-group a {
+  color: #00ccff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.checkbox-group a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  background: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(20px);
+  color: #fff;
+  padding: 60px 20px 30px;
+  font-family: 'Inter', sans-serif;
+  margin-top: 60px;
+}
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+}
+.footer-column h3 {
+  font-family: 'Playfair Display', serif;
+  color: #00aaff;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  letter-spacing: -0.3px;
+}
+.footer-info p {
+  color: #d0d0d0;
+  line-height: 1.7;
+}
+.footer-contact p {
+  margin: 12px 0;
+  font-weight: 400;
+  color: #e0e0e0;
+}
+.footer-contact i {
+  margin-right: 12px;
+  color: #00aaff;
+  width: 20px;
+}
+.footer-social {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+.footer-social a {
+  color: #00aaff;
+  font-size: 1.6rem;
+  transition: all 0.3s ease;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(0, 170, 255, 0.1);
+}
+.footer-social a:hover {
+  color: #fff;
+  background: rgba(0, 170, 255, 0.3);
+  transform: translateY(-3px);
+}
+.footer-links a {
+  display: block;
+  margin: 10px 0;
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 400;
+  transition: all 0.3s ease;
+  padding: 5px 0;
+}
+.footer-links a:hover {
+  color: #00aaff;
+  padding-left: 10px;
+}
+.footer-logo {
+  width: 90px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  filter: brightness(1.1);
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.95rem;
+  color: #bbb;
+  font-weight: 300;
+}
+
+/* Media queries para responsividade */
+
+@media(max-width: 1024px) {
+  .criteria-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  .criteria-image {
+    order: -1;
+  }
+}
+
+@media(max-width: 768px) {
+  .section {
+    padding: 40px 15px;
+  }
+  .criteria-section {
+    padding: 40px 25px;
+    margin: 20px 0;
+  }
+  .form-box {
+    padding: 35px 25px;
+    margin: 20px;
+  }
+  .criteria-list li {
+    padding: 15px 20px;
+    font-size: 0.95rem;
+  }
+  .btn-voltar {
+    top: 15px;
+    left: 15px;
+  }
+  .btn-voltar button,
+  .btn-voltar .voltar-btn {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  .form-box {
+    padding: 25px;
+  }
+  .input-group i {
+    left: 12px;
+    font-size: 1rem;
+  }
+  .form-box input,
+  .form-box textarea {
+    padding-left: 40px;
+    font-size: 0.95rem;
+  }
+  .criteria-list li {
+    margin: 10px 0;
+    padding: 12px 15px;
+  }
+}
+  </style>
+</head>
+
+<body>
+  <!-- Back Button -->
+ <div class="btn-voltar">
+  <a href="index.html" class="voltar-btn"><i class="fas fa-arrow-left"></i> Voltar</a>
+</div>
+
+  <!-- Criteria Section -->
+  <section class="section">
+    <div class="criteria-section">
+      <div class="criteria-container">
+        <div class="criteria-content">
+         
+          
+          <ul class="criteria-list">
+           <p>Para garantir que a consultoria seja eficaz e tenha valor real para o seu negócio, estabelecemos critérios claros e objetivos:</p>
+           
+            <li>Ter um representante responsável que possa participar das sessões</li>
+            <li>Informar corretamente a área de atuação e os desafios da sua empresa</li>
+            <li>Estar disponível para reuniões online ou presenciais, conforme necessário</li>
+            
+          </ul>
+
+          <p>Mediante solicitação através do formulário, nossa equipe realizará uma análise inicial e entrará em contacto com as empresas para uma avaliação mais detalhada.</p>
+        </div>
+        <div class="criteria-image">
+          <img src="fcm.png" alt="Financial Capital Managers - Logo Profissional"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section class="form-section">
+    <form class="form-box" method="post" action="https://www.freecodecamp.org">
+      
+
+      <label for="primeiro">Nome da empresa:</label>
+      <div class="input-group">
+        <i class="fas fa-building"></i>
+        <input id="primeiro" name="primeiro" type="text" placeholder="Digite o nome da sua empresa" required />
+      </div>
+
+      <label for="email">Email corporativo:</label>
+      <div class="input-group">
+        <i class="fas fa-envelope"></i>
+        <input id="email" name="email" type="email" placeholder="Digite o email da empresa" required />
+      </div>
+
+      <label for="bio">Descrição da atividade empresarial:</label>
+      <div class="input-group">
+        <i class="fas fa-comment-dots"></i>
+        <textarea id="bio" name="bio" rows="4" placeholder="Descreva brevemente a atividade principal da sua empresa e os principais desafios que enfrenta..."></textarea>
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="termos" required />
+        <label for="termos">
+          Aceito os <a href="#" target="_blank">termos e condições</a> da consultoria e autorizo o contato da equipe Financial Capital Managers.
+        </label>
+      </div>
+
+      <input type="submit" value="Enviar Solicitação" />
+    </form>
+  </section>
+
+ <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-column footer-info">
+        <h3>Financial Capital Managers</h3>
+        <p>Especialistas em Gestão Financeira Empresarial</p>
+      </div>
+
+      <div class="footer-column footer-contact">
+        <h3>Contactos</h3>
+        <p>
+          <a href="mailto:financialcapital.managers@gmail.com" style="color: #fff; text-decoration: none;">
+            <i class="fas fa-envelope"></i>
+            financialcapital.managers@gmail.com
+          </a>
+        </p>
+        <p><i class="fas fa-phone"></i> +244 948369525</p>
+      
+      </div>
+
+      <div class="footer-column footer-links">
+        <h3>Links Úteis</h3>
+        <a href="sobre.html">Sobre</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="termo.html">Termos de Uso</a>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="CV.html">Portfólio</a>
+      </div>
+
+      <div class="footer-column">
+        <img src="fcm.png" alt="FCM Logo" class="footer-logo">
+        <h3>Redes Sociais</h3>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/profile.php?id=61580406728902" target="_blank"><i class="fab fa-facebook-f"></i></a>
+         <a href="https://www.instagram.com/financialcapital.managers/" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-instagram"></i>
+</a>
+          <a href="https://www.linkedin.com/company/30103089/admin/dashboard/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/244948369525" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2025 Financial Capital Managers. Todos os direitos reservados.
+    </div>
+  </footer>
+</body>
+</html>

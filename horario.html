@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Horários de Atendimento e Compromissos | Financial Capital Managers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Confira os horários de funcionamento e os compromissos da Financial Capital Managers com seus clientes. Atendimento personalizado e excelência garantida.">
+  <meta name="keywords" content="horário de atendimento, contabilidade, gestão financeira, compromisso com cliente, Financial Capital Managers, atendimento personalizado">
+  <meta name="author" content="Financial Capital Managers">
+  <link rel="canonical" href="https://www.seusite.com/horarios.html">
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Horários de Atendimento | Financial Capital Managers" />
+  <meta property="og:description" content="Conheça os horários de funcionamento e os compromissos com o cliente da Financial Capital Managers. Ética, pontualidade e excelência." />
+  <meta property="og:image" content="https://www.seusite.com/logo.png" />
+  <meta property="og:url" content="https://www.seusite.com/horarios.html" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Horários e Compromissos | Financial Capital Managers" />
+  <meta name="twitter:description" content="Veja os horários de funcionamento e o compromisso com a excelência no atendimento ao cliente." />
+  <meta name="twitter:image" content="https://www.seusite.com/logo.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- Font Awesome CDN -->
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+     :root {
+      --primary-blue: #0066cc;
+      --secondary-blue: #00aaff;
+      --accent-blue: #4da6ff;
+      --dark-navy: #0a0d14;
+      --light-navy: #1a1f2e;
+      --darker-navy: #050608;
+      --text-primary: #ffffff;
+      --text-secondary: #c8d3e0;
+      --text-muted: #9ca3af;
+      --glass-bg: rgba(255, 255, 255, 0.08);
+      --glass-border: rgba(255, 255, 255, 0.15);
+      --shadow-soft: 0 12px 48px rgba(0, 0, 0, 0.3);
+      --shadow-strong: 0 32px 80px rgba(0, 0, 0, 0.4);
+      --gradient-primary: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+      --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.04));
+      --gradient-text: linear-gradient(135deg, var(--text-primary) 0%, var(--secondary-blue) 100%);
+    }
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', Arial, sans-serif;
+      background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        url('Demo.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      border-bottom: 2px solid #00aaff;
+    }
+
+    header h1 {
+     font-size: clamp(1.5rem, 5vw, 1.5rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 28px;
+      background: var(--gradient-text);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -0.02em;
+    }
+
+    main.container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.65);
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 170, 255, 0.2);
+    }
+
+    nav a.voltar {
+      display: inline-block;
+      margin-bottom: 20px;
+      background-color: #00aaff;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    nav a.voltar:hover {
+      background-color: #0077cc;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+     font-size: clamp(1.5rem, 3vw, 1.5rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 28px;
+      background: var(--gradient-text);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #ddd;
+      line-height: 1.6;
+      text-align: justify;
+    }
+
+    .horarios {
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+
+    .horarios table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 300px;
+    }
+
+    .horarios th, .horarios td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      color: #fff;
+    }
+
+    .horarios th {
+      color: #00ccff;
+      font-weight: bold;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    ul li i {
+      margin-right: 6px;
+    }
+
+    footer.site-footer {
+      background-color: rgba(0, 0, 0, 0.8);
+      color: #fff;
+      padding: 40px 20px;
+      font-size: 0.95rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      min-width: 200px;
+    }
+
+    .footer-info h3 {
+      color: #00aaff;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-info p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+    }
+
+    .footer-social {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .footer-social a {
+      color: #00aaff;
+      font-size: 1.4rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-social a:hover {
+      color: #fff;
+    }
+
+    .footer-links {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .footer-links a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.85rem;
+      color: #ccc;
+    }
+
+    .footer-logo {
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      h2 {
+        font-size: 1.4rem;
+      }
+
+      main.container {
+        margin: 20px 10px;
+        padding: 15px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .footer-social {
+        justify-content: center;
+      }
+
+      .footer-links {
+        align-items: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-clock" aria-hidden="true"></i> Horários & Comprometimentos</h1>
+  </header>
+
+  <main class="container">
+    <nav aria-label="breadcrumb">
+      <a href="index.html" class="voltar"><i class="fas fa-arrow-left"></i> Voltar para Home</a>
+    </nav>
+
+    <section>
+      <h2><i class="fas fa-calendar-alt" aria-hidden="true"></i> Horário de Funcionamento</h2>
+      <div class="horarios">
+        <table>
+          <thead>
+            <tr><th scope="col">Dia</th><th scope="col">Horário</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Segunda a Sexta</td><td>08:00 - 18:00</td></tr>
+            <tr><td>Sábados</td><td>09:00 - 13:00</td></tr>
+            <tr><td>Domingos e Feriados</td><td>Fechado</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2><i class="fas fa-handshake" aria-hidden="true"></i> Comprometimentos com o Cliente</h2>
+      <p style="text-align: start;">Na <strong>FINANCIAL CAPITAL MANAGERS</strong>, prezamos pela excelência no atendimento, ética profissional e total transparência nas relações. Nosso compromisso é oferecer:</p>
+      <ul>
+        <li><i class="fas fa-check-circle" style="color: #00ccff; text-align: start;"></i> Atendimento humanizado e personalizado</li>
+        <li><i class="fas fa-check-circle" style="color: #00ccff; text-align: start;"></i> Respostas rápidas e eficientes</li>
+        <li><i class="fas fa-check-circle" style="color: #00ccff; text-align: start;"></i> Atualização constante nas normas e leis</li>
+        <li><i class="fas fa-check-circle" style="color: #00ccff; text-align: start;"></i> Transparência e integridade em todos os processos</li>
+        <li><i class="fas fa-check-circle" style="color: #00ccff; text-align: start;"></i> Compromisso com a pontualidade e qualidade</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
